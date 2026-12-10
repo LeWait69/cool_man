@@ -1,0 +1,29 @@
+{
+  "calib_json": "C:\\Users\\m3rak\\PycharmProjects\\stereo_camera\\workspace_3d\\config\\calib_pinhole.json",
+  "camera": {
+    "index": null,
+    "width": 2560,
+    "height": 720,
+    "fps": 30
+  },
+  "reference_board": {
+    "cols": 9,
+    "rows": 6,
+    "square_size_mm": 22.0,
+    "expected_distance_mm": 600.0
+  },
+  "workspace_limits_mm": {
+    "min_z": 250.0,
+    "max_z": 700.0,
+    "min_x": -300.0,
+    "max_x": 300.0,
+    "min_y": -250.0,
+    "max_y": 250.0
+  },
+  "serial": {
+  "enabled": true,
+  "port": "COM3",
+  "baudrate": 115200,
+  "send_interval_sec": 0.05
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "objects": [
+    {
+      "id": "red_cylinder",
+      "name": "Red",
+      "width_mm": 30.0,
+      "height_mm": 87.0,
+      "hsv_lower": [
+        170,
+        132,
+        87
+      ],
+      "hsv_upper": [
+        3,
+        225,
+        182
+      ],
+      "min_area_px": 608,
+      "open_size": 5,
+      "close_size": 15,
+      "mask_blur": 5,
+      "use_hull": 1
+    },
+    {
+      "id": "blue_cylinder",
+      "name": "Blue",
+      "width_mm": 30.0,
+      "height_mm": 87.0,
+      "hsv_lower": [
+        66,
+        88,
+        52
+      ],
+      "hsv_upper": [
+        135,
+        181,
+        141
+      ],
+      "min_area_px": 1000,
+      "open_size": 8,
+      "close_size": 15,
+      "mask_blur": 5,
+      "use_hull": 1
+    }
+  ]
+}
